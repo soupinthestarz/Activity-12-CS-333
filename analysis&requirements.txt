@@ -1,0 +1,28 @@
+**NOTE: We ran out of time in the previous assignment, and as such had to rewrite our tests because they were failing incorrectly.
+In this version, the tests are different and refined, and we adjusted the requirement to add in a new requirement (initializing symbol as none).
+Because of this new requirement, there are 6 failures, but this is expected because the symbol is NOT set to none yet. The tests expect none because this is the new requirement we are adding in.
+
+Requirements
+
+Board
+1. A new Board has a 3x3 grid. Every cell starts empty (represented by a space).
+2. The board accepts only the player symbols X and O.
+3. A move places the given symbol in an empty cell addressed by integer coordinates from 0 through 2.
+4. A move is rejected if its symbol is invalid, either coordinate is not an integer in the range 0 through 2, or the target cell is already occupied. A rejected move leaves the board unchanged. (status message to terminal)
+5. A player wins when their symbol fills any complete row, column, or either diagonal.
+6. The board is full when none of its cells are empty. A full board with no winner is a tie.
+
+Player
+7. Each Player has a symbols
+8. (NEW REQUIREMENT***) Player's symbol is initially none. 
+8. A Player accepts X or O as its symbol and rejects any other value. Symbols are uppercase and case sensitive.
+9. A Player can determine whether integer row and column coordinates identify a cell on the 3x3 board. Non integer values, including booleans, are invalid coordinates.
+
+Command line interaction and testing scope
+10. The command line game asks players for moves using row and column coordinates. If the coordinates are invalid, it asks that player again until a valid coordinate is entered.
+11. The unit tests in this submission cover the testable Board and Player rules. Prompt wording and repeated interactive input are command line behavior and are not tested in this unit-test suite.
+
+
+Analysis
+Looking at Ava's previous code, because we started with the program first, the player class lacked testable functionality. This time, since we started with tests first, we were able to test functionality
+of the player class. The tests for the board class have been significantly streamlined to reduce brute force code tests. The function of board is nearly identical, except board has had some of its responsibility shifted into player. Additionally, to account for the fact we had to successfully test everything, all functions now return something, where previously some would simply print to terminal. A new requirement was also created to have the player initialize to none instead of X or O. 
