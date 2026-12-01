@@ -1,0 +1,16 @@
+Requirements for our program:
+
+Board:
+    Board should be a 3x3 grid. 
+    Board should update with player's chosen piece accordingly.
+    If board is completely full and no wincon, then game should end in a stalemate/tie. 
+    If one player successfully place 3 pieces in a row either horizontally, diagonally, or vertically they win the game. 
+
+Player:
+    Player should have a piece (either X or O)
+    Player should be able to select a space to place their piece.
+        Space should be denoted as a coordinate value (i.e; [1, 1], [0, 2],etc).
+        If selected space is invalid, program should loop and have player select again until valid coordinate value is inputted.
+    
+    
+
