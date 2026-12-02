@@ -1,7 +1,7 @@
 class Player:
     def __init__(self):
         # functionality from requirement stating that symbol would be initially none is not implemented, it is left as initialized.
-        self.symbol = "X"
+        self.symbol = None
 
     def set_symbol(self, symbol):
         if symbol not in ("X", "O"):
